@@ -1,0 +1,71 @@
+setting asax scratch directory
+ 
+============================================================
+=====         Summary of your script job               =====
+============================================================
+  The script file is: cold31.sh
+  The time limit is 360:00:00 HH:MM:SS.
+  The target directory is: /home/uahclsf0084/project/adder
+  The working directory is:  /scratch-local/uahclsf0084.cold31.127914.asax-pbs1
+  The memory limit is: 48gb
+  The job will start running after: 202611252349.46
+  Job Name: cold31
+  Queue: -q large
+  Constraints: :cpuchip=Milan
+  Using  128  cores on master node  asax017.asc.edu
+  Node list:  asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu asax017.asc.edu
+  Cores:  128
+  Command typed:
+/scripts/run_script cold31.sh     
+  Queue submit command:
+qsub -q large -j oe -N cold31 -a 202611252349.46 -r n -M bs0207@uah.edu -l walltime=360:00:00 -l select=ncpus=128:mpiprocs=128:mem=48000mb:cpuchip=Milan 
+-------------------------------------------------------------------------------
+The following dependent module(s) are not currently loaded: gcc-runtime/13.2.0-7qblajy (required by: gmp/6.3.0-elitxmf, mpfr/4.2.1-jqdrpsg, mpc/1.3.1-mwqlmlz, gcc/14.2.0-vxkbsai), glibc/2.28-45t6mcv (required by: gmp/6.3.0-elitxmf, mpfr/4.2.1-jqdrpsg, mpc/1.3.1-mwqlmlz, gcc/14.2.0-vxkbsai)
+-------------------------------------------------------------------------------
+host: asax017  date: Fri Nov 27 03:40:18 CST 2026  cores given: 128
+load at start:  03:40:18 up 62 days, 18:06,  0 users,  load average: 21.23, 29.36, 30.91
+PASS team scans (Kogge-Stone, Brent-Kung), T = 1..33
+adders: 5616 cases, 0 failures
+ALL OPENMP TESTS PASSED
+load at end:  03:40:44 up 62 days, 18:07,  0 users,  load average: 25.06, 29.16, 30.77
+done
+== results/final_warm31.csv
+bind   method             pattern      bits thr  n    median_s       min_s   rsd% B/limb     GB/s
+-      cla_serial         random         30   1 31    0.043092    0.042863   0.29     48    18.69
+-      cla_serial         random         30   8 31    0.006117    0.005475   4.70     48   131.66
+-      cla_serial         random         30  16 31    0.002700    0.002646   1.27     48   298.30
+-      cla_serial         random         30  32 31    0.001384    0.001354   2.67     48   582.07
+-      cla_serial         random         30  64 31    0.000875    0.000812   4.16     48   919.92
+-      cla_serial         random         30 128 31    0.000627    0.000503  18.21     48  1283.42
+-      omp_ripple         random         30   1 31    0.022839    0.022775   0.17     32    23.51
+-      omp_ripple         random         30   8 31    0.002902    0.002857   1.10     32   185.01
+-      omp_ripple         random         30  16 31    0.001405    0.001398   2.22     32   382.08
+-      omp_ripple         random         30  32 31    0.000713    0.000704   0.57     32   753.34
+-      omp_ripple         random         30  64 31    0.000507    0.000438   7.57     32  1058.15
+-      omp_ripple         random         30 128 31    0.000379    0.000282  65.06     32  1416.79
+-      vadd               random         30   1 31    0.014632    0.014613   0.12     32    36.69
+-      vadd               random         30   8 31    0.001911    0.001878   4.63     32   280.99
+-      vadd               random         30  16 31    0.000498    0.000497   0.50     32  1077.08
+-      vadd               random         30  32 31    0.000486    0.000405   7.96     32  1105.36
+-      vadd               random         30  64 31    0.000449    0.000356  11.54     32  1195.79
+-      vadd               random         30 128 31    0.000355    0.000313  14.07     32  1512.63
+== results/final_cold31.csv
+bind   method             pattern      bits thr  n    median_s       min_s   rsd% B/limb     GB/s
+-      cla_serial         random         30   1 31    0.043093    0.042944   0.22     48    18.69
+-      cla_serial         random         30   8 31    0.006588    0.005499   4.15     48   122.23
+-      cla_serial         random         30  16 31    0.002782    0.002720   2.14     48   289.51
+-      cla_serial         random         30  32 31    0.001459    0.001437  19.72     48   551.88
+-      cla_serial         random         30  64 31    0.001007    0.000964  39.10     48   800.00
+-      cla_serial         random         30 128 31    0.000930    0.000879  44.80     48   866.21
+-      omp_ripple         random         30   1 31    0.022914    0.022832   0.20     32    23.43
+-      omp_ripple         random         30   8 31    0.003379    0.002901   4.25     32   158.91
+-      omp_ripple         random         30  16 31    0.001537    0.001509   5.88     32   349.26
+-      omp_ripple         random         30  32 31    0.001034    0.000993  20.19     32   519.17
+-      omp_ripple         random         30  64 31    0.000933    0.000846  26.56     32   575.22
+-      omp_ripple         random         30 128 31    0.000981    0.000936  24.42     32   547.15
+-      vadd               random         30   1 31    0.015367    0.015306   0.32     32    34.94
+-      vadd               random         30   8 31    0.002446    0.002393   2.46     32   219.46
+-      vadd               random         30  16 31    0.000913    0.000780  36.23     32   588.19
+-      vadd               random         30  32 31    0.000535    0.000497  39.78     32  1003.97
+-      vadd               random         30  64 31    0.000498    0.000475  38.38     32  1078.82
+-      vadd               random         30 128 31    0.000565    0.000539  35.60     32   950.85

@@ -1,0 +1,49 @@
+host: asax020  date: Wed Nov 25 23:45:50 CST 2026
+nodes: 4   cores per node: 15
+asax020 cores=15 Cpus_allowed_list:	0-127
+asaxg007 cores=15 Cpus_allowed_list:	48-62
+asaxg005 cores=15 Cpus_allowed_list:	0-14
+asaxg006 cores=15 Cpus_allowed_list:	0-14
+MPI tests (P=1, 15 OpenMP threads): 16 cases, 0 failures
+ALL MPI TESTS PASSED
+MPI tests (P=2, 15 OpenMP threads): 18 cases, 0 failures
+ALL MPI TESTS PASSED
+MPI tests (P=4, 15 OpenMP threads): 18 cases, 0 failures
+ALL MPI TESTS PASSED
+done
+== results/step7_mpi3.csv
+bind   method             pattern      bits thr  n    median_s       min_s   rsd% B/limb     GB/s
+-      mpi_chain          chain_r4       34  60  7    0.304761    0.293727   1.74     32    28.19
+-      mpi_chain          random_r1      30  15  7    0.020591    0.020538   6.23     32    26.07
+-      mpi_chain          random_r1      34  15  7    0.344673    0.336175   1.18     32    24.92
+-      mpi_chain          random_r2      30  30  7    0.018944    0.018856   9.99     32    28.34
+-      mpi_chain          random_r2      34  30  7    0.314264    0.312349   0.69     32    27.33
+-      mpi_chain          random_r4      30  60  7    0.018582    0.018449   9.81     32    28.89
+-      mpi_chain          random_r4      34  60  7    0.305064    0.297138   1.49     32    28.16
+-      mpi_chain_omp      chain_r4       34  60  7    0.404787    0.404146   0.18      -        -
+-      mpi_chain_omp      random_r1      30  15  7    0.001580    0.001553   3.47      -        -
+-      mpi_chain_omp      random_r1      32  15  7    0.006095    0.005981   6.86      -        -
+-      mpi_chain_omp      random_r1      34  15  7    0.029199    0.027173   3.98      -        -
+-      mpi_chain_omp      random_r2      30  30  7    0.005926    0.005786   7.00      -        -
+-      mpi_chain_omp      random_r2      33  30  7    0.060257    0.059726   0.53      -        -
+-      mpi_chain_omp      random_r2      34  30  7    0.121336    0.120695   0.29      -        -
+-      mpi_chain_omp      random_r4      30  60  7    0.005255    0.004893   8.49      -        -
+-      mpi_chain_omp      random_r4      34  60 14    0.167540    0.167022   0.29      -        -
+-      mpi_relay          chain_r4       34  60  7    0.114164    0.113952   0.12      -        -
+-      mpi_relay          random_r1      30  15  7    0.001577    0.001546   4.22      -        -
+-      mpi_relay          random_r1      32  15  7    0.006245    0.006143   6.48      -        -
+-      mpi_relay          random_r1      34  15  7    0.027086    0.026795   1.63      -        -
+-      mpi_relay          random_r2      30  30  7    0.004701    0.004565   4.04      -        -
+-      mpi_relay          random_r2      33  30  7    0.053425    0.053384   0.06      -        -
+-      mpi_relay          random_r2      34  30  7    0.106404    0.106285   0.17      -        -
+-      mpi_relay          random_r4      30  60  7    0.001663    0.001437   9.03      -        -
+-      mpi_relay          random_r4      34  60 14    0.053708    0.053468   0.27      -        -
+-      mpi_scan           chain_r4       34  60  7    0.113845    0.113553   1.65     32    75.45
+-      mpi_scan           random_r1      30  15  7    0.001550    0.001537   3.68     32   346.32
+-      mpi_scan           random_r1      32  15  7    0.006768    0.006098   7.47     32   317.30
+-      mpi_scan           random_r1      34  15  7    0.027285    0.026815   5.91     32   314.82
+-      mpi_scan           random_r2      30  30  7    0.004667    0.004525   4.13     32   115.03
+-      mpi_scan           random_r2      33  30  7    0.053375    0.053299   0.09     32    80.47
+-      mpi_scan           random_r2      34  30  7    0.106366    0.106292   0.05     32    80.76
+-      mpi_scan           random_r4      30  60  7    0.001599    0.001464  11.71     32   335.66
+-      mpi_scan           random_r4      34  60 14    0.053755    0.053470   0.37     32   159.80

@@ -1,0 +1,91 @@
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 3204459 (/home/uahclsf0084/project/adder/bin/bench_gpu)
+GPU: NVIDIA A100 80GB PCIe MIG 1g.10gb | 14 SMs | 10.2 GB | peak DRAM ~242 GB/s
+==PROF== Profiling "k_rip_local": 0%....50%....100% - 6 passes
+==PROF== Profiling "k_scan_bsum": 0%....50%....100% - 6 passes
+==PROF== Profiling "k_rip_fix": 0%....50%....100% - 6 passes
+==PROF== Profiling "k_rip_local": 0%....50%....100% - 6 passes
+==PROF== Profiling "k_scan_bsum": 0%....50%....100% - 6 passes
+==PROF== Profiling "k_rip_fix": 0%....50%....100% - 6 passes
+gpu_ripple,random,28,14,0,0.562659973,0.4771,0.1789,seq
+gpu_ripple_e2e,random,28,14,0,0.572584412,0.4688,0.1758,seq
+==PROF== Disconnected from process 3204459
+[3204459] bench_gpu@127.0.0.1
+  k_rip_local(const unsigned long long *, const unsigned long long *, unsigned long long *, unsigned long, unsigned char *, unsigned char *) (4096, 1, 1)x(256, 1, 1), Context 1, Stream 7, Device 0, CC 8.0
+    Warning: Data collection happened without fixed GPU frequencies. Profiling results may be inconsistent.
+    Section: Command line profiler metrics
+    -------------------------------------------------- ----------- ------------
+    Metric Name                                        Metric Unit Metric Value
+    -------------------------------------------------- ----------- ------------
+    dram__bytes_read.sum                                     Mbyte        67.12
+    dram__bytes_write.sum                                    Mbyte        32.34
+    dram__throughput.avg.pct_of_peak_sustained_elapsed           %        88.03
+    gpu__time_duration.sum                                      us       467.07
+    sm__throughput.avg.pct_of_peak_sustained_elapsed             %        21.55
+    -------------------------------------------------- ----------- ------------
+
+  k_scan_bsum(unsigned char *, unsigned long, unsigned char *) (1, 1, 1)x(1024, 1, 1), Context 1, Stream 7, Device 0, CC 8.0
+    Warning: Data collection happened without fixed GPU frequencies. Profiling results may be inconsistent.
+    Section: Command line profiler metrics
+    -------------------------------------------------- ----------- ------------
+    Metric Name                                        Metric Unit Metric Value
+    -------------------------------------------------- ----------- ------------
+    dram__bytes_read.sum                                     Kbyte        15.10
+    dram__bytes_write.sum                                     byte            0
+    dram__throughput.avg.pct_of_peak_sustained_elapsed           %         1.31
+    gpu__time_duration.sum                                      us         4.80
+    sm__throughput.avg.pct_of_peak_sustained_elapsed             %         2.62
+    -------------------------------------------------- ----------- ------------
+
+  k_rip_fix(unsigned long long *, unsigned long, const unsigned char *, const unsigned char *) (4096, 1, 1)x(256, 1, 1), Context 1, Stream 7, Device 0, CC 8.0
+    Warning: Data collection happened without fixed GPU frequencies. Profiling results may be inconsistent.
+    Section: Command line profiler metrics
+    -------------------------------------------------- ----------- ------------
+    Metric Name                                        Metric Unit Metric Value
+    -------------------------------------------------- ----------- ------------
+    dram__bytes_read.sum                                     Mbyte        26.24
+    dram__bytes_write.sum                                    Mbyte        15.71
+    dram__throughput.avg.pct_of_peak_sustained_elapsed           %        85.84
+    gpu__time_duration.sum                                      us       202.02
+    sm__throughput.avg.pct_of_peak_sustained_elapsed             %        37.60
+    -------------------------------------------------- ----------- ------------
+
+  k_rip_local(const unsigned long long *, const unsigned long long *, unsigned long long *, unsigned long, unsigned char *, unsigned char *) (4096, 1, 1)x(256, 1, 1), Context 1, Stream 7, Device 0, CC 8.0
+    Warning: Data collection happened without fixed GPU frequencies. Profiling results may be inconsistent.
+    Section: Command line profiler metrics
+    -------------------------------------------------- ----------- ------------
+    Metric Name                                        Metric Unit Metric Value
+    -------------------------------------------------- ----------- ------------
+    dram__bytes_read.sum                                     Mbyte        67.12
+    dram__bytes_write.sum                                    Mbyte        32.32
+    dram__throughput.avg.pct_of_peak_sustained_elapsed           %        88.35
+    gpu__time_duration.sum                                      us       465.28
+    sm__throughput.avg.pct_of_peak_sustained_elapsed             %        21.63
+    -------------------------------------------------- ----------- ------------
+
+  k_scan_bsum(unsigned char *, unsigned long, unsigned char *) (1, 1, 1)x(1024, 1, 1), Context 1, Stream 7, Device 0, CC 8.0
+    Warning: Data collection happened without fixed GPU frequencies. Profiling results may be inconsistent.
+    Section: Command line profiler metrics
+    -------------------------------------------------- ----------- ------------
+    Metric Name                                        Metric Unit Metric Value
+    -------------------------------------------------- ----------- ------------
+    dram__bytes_read.sum                                     Kbyte        14.98
+    dram__bytes_write.sum                                     byte            0
+    dram__throughput.avg.pct_of_peak_sustained_elapsed           %         1.30
+    gpu__time_duration.sum                                      us         4.86
+    sm__throughput.avg.pct_of_peak_sustained_elapsed             %         2.61
+    -------------------------------------------------- ----------- ------------
+
+  k_rip_fix(unsigned long long *, unsigned long, const unsigned char *, const unsigned char *) (4096, 1, 1)x(256, 1, 1), Context 1, Stream 7, Device 0, CC 8.0
+    Warning: Data collection happened without fixed GPU frequencies. Profiling results may be inconsistent.
+    Section: Command line profiler metrics
+    -------------------------------------------------- ----------- ------------
+    Metric Name                                        Metric Unit Metric Value
+    -------------------------------------------------- ----------- ------------
+    dram__bytes_read.sum                                     Mbyte        26.24
+    dram__bytes_write.sum                                    Mbyte        15.70
+    dram__throughput.avg.pct_of_peak_sustained_elapsed           %        86.08
+    gpu__time_duration.sum                                      us       201.44
+    sm__throughput.avg.pct_of_peak_sustained_elapsed             %        37.71
+    -------------------------------------------------- ----------- ------------
+

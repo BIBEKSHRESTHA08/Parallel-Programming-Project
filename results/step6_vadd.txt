@@ -1,0 +1,35 @@
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 3204396 (/home/uahclsf0084/project/adder/bin/bench_gpu)
+GPU: NVIDIA A100 80GB PCIe MIG 1g.10gb | 14 SMs | 10.2 GB | peak DRAM ~242 GB/s
+==PROF== Profiling "k_vadd": 0%....50%....100% - 6 passes
+==PROF== Profiling "k_vadd": 0%....50%....100% - 6 passes
+gpu_vadd,random,28,14,0,0.184408966,1.4557,0.5459,seq
+gpu_vadd_e2e,random,28,14,0,0.190648071,1.4080,0.5280,seq
+==PROF== Disconnected from process 3204396
+[3204396] bench_gpu@127.0.0.1
+  k_vadd(const unsigned long long *, const unsigned long long *, unsigned long long *, unsigned long) (16384, 1, 1)x(256, 1, 1), Context 1, Stream 7, Device 0, CC 8.0
+    Warning: Data collection happened without fixed GPU frequencies. Profiling results may be inconsistent.
+    Section: Command line profiler metrics
+    -------------------------------------------------- ----------- ------------
+    Metric Name                                        Metric Unit Metric Value
+    -------------------------------------------------- ----------- ------------
+    dram__bytes_read.sum                                     Mbyte        67.11
+    dram__bytes_write.sum                                    Mbyte        31.49
+    dram__throughput.avg.pct_of_peak_sustained_elapsed           %        89.17
+    gpu__time_duration.sum                                      us       457.09
+    sm__throughput.avg.pct_of_peak_sustained_elapsed             %         8.37
+    -------------------------------------------------- ----------- ------------
+
+  k_vadd(const unsigned long long *, const unsigned long long *, unsigned long long *, unsigned long) (16384, 1, 1)x(256, 1, 1), Context 1, Stream 7, Device 0, CC 8.0
+    Warning: Data collection happened without fixed GPU frequencies. Profiling results may be inconsistent.
+    Section: Command line profiler metrics
+    -------------------------------------------------- ----------- ------------
+    Metric Name                                        Metric Unit Metric Value
+    -------------------------------------------------- ----------- ------------
+    dram__bytes_read.sum                                     Mbyte        67.11
+    dram__bytes_write.sum                                    Mbyte        31.53
+    dram__throughput.avg.pct_of_peak_sustained_elapsed           %        89.08
+    gpu__time_duration.sum                                      us       457.76
+    sm__throughput.avg.pct_of_peak_sustained_elapsed             %         8.35
+    -------------------------------------------------- ----------- ------------
+
